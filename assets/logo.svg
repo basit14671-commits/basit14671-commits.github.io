@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="EiiBOX logo">
+  <rect width="64" height="64" rx="16" fill="#5b3df5"/>
+  <path d="M11 27.5 L32 39 L32 57 L11 45.5 Z" fill="#ffffff"/>
+  <path d="M53 27.5 L32 39 L32 57 L53 45.5 Z" fill="#ffffff" fill-opacity="0.72"/>
+  <path d="M32 14 L53 25.5 L32 37 L11 25.5 Z" fill="#ffffff" fill-opacity="0.45"/>
+</svg>

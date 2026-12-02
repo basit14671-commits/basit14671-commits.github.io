@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://basitbasit14671-commits.github.io/sitemap.xml
